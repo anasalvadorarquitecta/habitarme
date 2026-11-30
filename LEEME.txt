@@ -1,0 +1,8 @@
+HABITARME 3.0 — INSTALACIÓN EN IPHONE
+1. Extrae el ZIP. En GitHub crea un repositorio público habitarme (o usa el anterior).
+2. Sube TODOS los archivos de esta carpeta a la raíz del repositorio (no el ZIP). Settings > Pages > Deploy from a branch > main > / (root) > Save.
+3. Abre la URL HTTPS publicada en Safari del iPhone. Compartir > Añadir a pantalla de inicio > Añadir.
+4. Para Rescate: en Atajos crea un atajo llamado Rescate con la acción Abrir URL y la dirección publicada seguida de #rescate, por ejemplo https://TUUSUARIO.github.io/habitarme/#rescate. Ajustes > Accesibilidad > Tocar > Tocar atrás > Tocar tres veces > Rescate. También puedes invocarlo con Siri. El atajo puede abrir Safari en lugar de la app instalada; sus datos pueden estar separados. Para garantizar acceso a tus datos usa el botón Rescate dentro de la app instalada.
+5. Actualización: exporta primero los datos en Más > Progreso. Conserva la dirección anterior. Si no aparece 3.0, cierra y vuelve a abrir con conexión. Importa la copia JSON si fuera necesario.
+Privacidad: los datos se guardan en localStorage, no cifrados ni sincronizados. No publiques copias de seguridad en GitHub. El código es público. Al borrar datos del navegador puedes perder registros. Exporta regularmente.
+Sin conexión: tras una primera carga HTTPS completa. La voz depende de iOS; los temporizadores no garantizan alertas con pantalla bloqueada o en segundo plano. No hay botón flotante global en iOS. Los ejercicios son orientativos y la rehabilitación vocal sigue las pautas de tu logopeda. No sustituye tratamiento del TDAH.
